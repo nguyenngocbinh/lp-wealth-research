@@ -1,0 +1,31 @@
+---
+title: "01 · Giới thiệu bài toán"
+---
+
+## Automated Market Maker và liquidity provider
+
+Automated Market Maker (AMM) tạo thanh khoản bằng một hàm định giá/xác định trạng thái pool thay vì sổ lệnh truyền thống. Người cung cấp thanh khoản (LP) nạp tài sản vào pool và nắm giữ quyền lợi kinh tế tương ứng với vị thế của mình.
+
+Wealth của LP phụ thuộc vào giá thị trường, quy tắc phân bổ tài sản, phí giao dịch, rebalancing, phạm vi thanh khoản và thời điểm rút vốn.
+
+## Câu hỏi nghiên cứu
+
+1. Giá tài sản được giả định biến động theo stochastic process nào?
+2. Pool/position được biểu diễn bằng hàm nào của giá?
+3. Wealth được đo theo numeraire nào?
+4. Đại lượng quan tâm là expected wealth, log-growth hay xác suất chạm ngưỡng?
+5. Mô phỏng có bỏ sót biến động giữa hai mốc thời gian không?
+
+## Ký hiệu
+
+| Ký hiệu | Ý nghĩa |
+|---|---|
+| $S_t$ | Giá tài sản rủi ro tại thời điểm t |
+| $W_t$ | Wealth của vị thế LP |
+| $r_{\alpha,t}$ | Lượng tài sản thứ nhất |
+| $r_{\beta,t}$ | Lượng tài sản thứ hai |
+| $\mu$ | Drift theo convention được chọn |
+| $\sigma$ | Volatility |
+| $\gamma$ | Tham số hình dạng; ý nghĩa phải theo định nghĩa nguồn |
+
+Không đồng nhất impermanent loss với toàn bộ lợi nhuận/thua lỗ LP. Phí, incentive, gas, rebalancing và rủi ro hợp đồng thông minh có thể thay đổi kết quả.
