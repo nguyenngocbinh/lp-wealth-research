@@ -1,0 +1,20 @@
+---
+title: "09 · Tài liệu tham khảo và quy ước"
+---
+
+## Nguồn gốc
+
+1. David Alexander White, [repository lp_wealth](https://github.com/david-alexander-white/lp_wealth).
+2. [Notebook open_problem_solution.ipynb](https://github.com/david-alexander-white/lp_wealth/blob/master/open_problem_solution.ipynb).
+
+## Tài liệu nền tảng
+
+- Øksendal, B. *Stochastic Differential Equations: An Introduction with Applications*.
+- Shreve, S. E. *Stochastic Calculus for Finance II: Continuous-Time Models*.
+- Glasserman, P. *Monte Carlo Methods in Financial Engineering*.
+
+## Quy ước
+
+Công thức GBM ở Chương 2 sử dụng $\mu$ là drift của giá trong $dS_t/S_t=\mu dt+\sigma dB_t$. Nếu nguồn dùng drift của log-price thì cần chuyển đổi theo Chương 2.
+
+Các chương hiện là diễn giải độc lập. Trước khi khẳng định kết quả định lượng thuộc notebook gốc, cần đối chiếu cell tính toán, helper functions, tham số và output của đúng phiên bản notebook.
