@@ -1,0 +1,45 @@
+---
+title: "02 · Nền tảng toán học"
+---
+
+## Brownian motion
+
+Brownian motion chuẩn $B_t$ có $B_0=0$, increments độc lập và:
+
+$$
+B_t-B_s\sim\mathcal{N}(0,t-s),\quad t>s.
+$$
+
+## Geometric Brownian Motion
+
+Một mô hình giá phổ biến là:
+
+$$
+\frac{dS_t}{S_t}=\mu\,dt+\sigma\,dB_t.
+$$
+
+Theo công thức Itô:
+
+$$
+d\log S_t=(\mu-\tfrac12\sigma^2)dt+\sigma dB_t,
+$$
+
+và nghiệm:
+
+$$
+S_t=S_0\exp\left[(\mu-\tfrac12\sigma^2)t+\sigma B_t\right].
+$$
+
+**Cẩn trọng về convention:** nếu tài liệu viết trực tiếp $d\log S_t=m\,dt+\sigma dB_t$, thì $m=\mu-\sigma^2/2$. Drift của giá và drift của log-price không giống nhau. Cụm từ “zero drift” chỉ rõ nghĩa sau khi xác định đang nói về đại lượng nào.
+
+## Log return
+
+Với bước thời gian $\Delta t$:
+
+$$
+\log\frac{S_{t+\Delta t}}{S_t}
+=(\mu-\tfrac12\sigma^2)\Delta t
++\sigma\sqrt{\Delta t}Z,\quad Z\sim\mathcal N(0,1).
+$$
+
+Đây là cơ sở mô phỏng GBM rời rạc; không tự động mô tả jumps, volatility clustering hoặc fat tails.
