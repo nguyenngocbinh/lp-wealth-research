@@ -1,0 +1,56 @@
+---
+title: "LP Wealth trong Automated Market Makers"
+subtitle: "Từ mô hình stochastic đến mô phỏng Monte Carlo"
+---
+
+::: {.hero-panel}
+<div class="hero-kicker">QUANTITATIVE RESEARCH NOTE</div>
+
+# LP Wealth Research
+
+Nghiên cứu cách wealth của liquidity provider biến động trong môi trường giá tài sản ngẫu nhiên, cách xây dựng mô hình toán học và kiểm chứng bằng mô phỏng.
+:::
+
+## Bắt đầu từ đâu?
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4}
+### 01 · Nền tảng
+
+Hiểu AMM, LP position, stochastic process và giả định của mô hình.
+
+[Đọc chương 1](chapters/01-introduction.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+### 02 · Toán học
+
+Đi từ động lực giá đến phương trình wealth và các đại lượng tăng trưởng.
+
+[Đọc chương 2](chapters/02-mathematical-foundation.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+### 03 · Tính toán
+
+Monte Carlo, Brownian Bridge và sai số rời rạc.
+
+[Đọc chương 5](chapters/05-monte-carlo.qmd)
+:::
+:::
+
+## Bản đồ nội dung
+
+| Chương | Nội dung |
+|---|---|
+| 01 | Giới thiệu bài toán |
+| 02 | Nền tảng toán học: Brownian motion, GBM và drift |
+| 03 | Mô hình LP wealth và các giả định của pool |
+| 04 | Khung phân tích giải tích bằng công thức Itô |
+| 05 | Mô phỏng Monte Carlo |
+| 06 | Brownian Bridge và sự kiện giữa các bước |
+| 07 | Thiết kế thí nghiệm số và kiểm tra hội tụ |
+| 08 | Giới hạn mô hình và ứng dụng |
+| 09 | Tài liệu tham khảo và quy ước |
+
+::: {.callout-note}
+Nguồn nghiên cứu gốc: [open_problem_solution.ipynb](https://github.com/david-alexander-white/lp_wealth/blob/master/open_problem_solution.ipynb). Repo hiện cung cấp phần diễn giải và mã minh họa độc lập; chưa sao chép notebook gốc.
+:::
