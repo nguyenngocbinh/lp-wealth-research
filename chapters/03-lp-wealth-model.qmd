@@ -1,0 +1,33 @@
+---
+title: "03 · Mô hình LP wealth"
+---
+
+## Xây dựng wealth
+
+Một biểu diễn khái quát cho vị thế nắm hai tài sản:
+
+$$
+W_t=r_{\alpha,t}S_t+r_{\beta,t}P_{\beta,t},
+$$
+
+trong đó $P_{\beta,t}$ là giá tài sản thứ hai theo numeraire đang dùng. Nếu tài sản thứ hai được chuẩn hóa làm numeraire thì $P_{\beta,t}=1$. Vì vậy dạng rút gọn $W_t=r_{\alpha,t}S_t+r_{\beta,t}$ chỉ đúng theo quy ước định giá đó.
+
+## Các thành phần cần đặc tả
+
+- Hàm invariant hoặc pool curve.
+- Quan hệ giữa giá và lượng token trong pool.
+- Phần sở hữu của LP.
+- Phí và cách phí được tích lũy.
+- Full-range hay concentrated liquidity.
+- Quy tắc rebalancing và thời điểm quan sát.
+
+Tham số hình dạng như $\gamma$ không có ý nghĩa thống nhất giữa mọi nghiên cứu; cần dùng định nghĩa trong mô hình nguồn, không suy diễn theo tên.
+
+## Tỷ lệ tăng trưởng
+
+$$
+G_{\mathrm{simple}}=\frac{W_T}{W_0}-1,\qquad
+G_{\log}=\frac{1}{T}\log\frac{W_T}{W_0}.
+$$
+
+Đại lượng log-growth cần nêu rõ đơn vị thời gian, numeraire và cách annualize.
