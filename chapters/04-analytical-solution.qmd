@@ -1,0 +1,29 @@
+---
+title: "04 · Phân tích giải tích"
+---
+
+## Khung suy luận bằng công thức Itô
+
+Với hàm wealth $W_t=f(S_t)$ và GBM ở Chương 2:
+
+$$
+dW_t=f'(S_t)dS_t+\tfrac12f''(S_t)(dS_t)^2.
+$$
+
+Do $(dB_t)^2=dt$, suy ra:
+
+$$
+dW_t=
+\left[\mu S_tf'(S_t)+\tfrac12\sigma^2S_t^2f''(S_t)\right]dt
++\sigma S_tf'(S_t)dB_t.
+$$
+
+Đây là công cụ tổng quát. Muốn suy ra biểu thức cụ thể phải thay đúng hàm pool/LP position và kiểm tra điều kiện biên.
+
+## Phân biệt các đại lượng kỳ vọng
+
+$$
+E[W_T],\quad E[\log W_T],\quad \log E[W_T]
+$$
+
+là các đại lượng khác nhau. Nói chung $E[\log W_T]\ne\log E[W_T]$. Không thay thế chúng khi đánh giá tăng trưởng dài hạn.
