@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "LP Wealth Research"
+  description: "Nghiên cứu wealth growth của liquidity providers trong AMM"
+  site-url: "https://nguyenngocbinh.github.io/lp-wealth-research/"
+  repo-url: "https://github.com/nguyenngocbinh/lp-wealth-research"
+  navbar:
+    left:
+      - text: "Trang chủ"
+        href: index.qmd
+      - text: "Các chương"
+        menu:
+          - chapters/01-introduction.qmd
+          - chapters/02-mathematical-foundation.qmd
+          - chapters/03-lp-wealth-model.qmd
+          - chapters/04-analytical-solution.qmd
+          - chapters/05-monte-carlo.qmd
+          - chapters/06-brownian-bridge.qmd
+          - chapters/07-numerical-experiments.qmd
+          - chapters/08-limitations-applications.qmd
+          - chapters/09-references.qmd
+  sidebar:
+    style: floating
+    search: true
+    contents:
+      - section: "Nghiên cứu"
+        contents:
+          - chapters/01-introduction.qmd
+          - chapters/02-mathematical-foundation.qmd
+          - chapters/03-lp-wealth-model.qmd
+          - chapters/04-analytical-solution.qmd
+          - chapters/05-monte-carlo.qmd
+          - chapters/06-brownian-bridge.qmd
+          - chapters/07-numerical-experiments.qmd
+          - chapters/08-limitations-applications.qmd
+          - chapters/09-references.qmd
+  page-footer:
+    left: "LP Wealth Research · Tài liệu học thuật"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/styles.scss]
+      dark: [darkly, assets/styles.scss]
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    math: mathjax
+    smooth-scroll: true
+    anchor-sections: true
+
+execute:
+  freeze: auto
+  cache: false
