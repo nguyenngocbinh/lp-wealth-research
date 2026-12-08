@@ -1,0 +1,19 @@
+---
+title: "06 · Brownian Bridge và sự kiện giữa các bước"
+---
+
+## Vấn đề quan sát rời rạc
+
+Mô phỏng thường chỉ lưu $S_{t_i}$ tại các mốc lưới. Một đường đi liên tục có thể vượt ngưỡng giữa $t_i$ và $t_{i+1}$, rồi quay lại trước mốc tiếp theo. Kiểm tra các điểm lưới đơn thuần sẽ bỏ sót sự kiện này.
+
+## Ý tưởng Brownian Bridge
+
+Brownian Bridge mô tả phân phối có điều kiện của quá trình bên trong một khoảng khi biết hai đầu mút. Với Brownian motion, điều kiện theo hai đầu mút cho kỳ vọng nội suy tuyến tính và phương sai tại thời điểm nội bộ phụ thuộc vào $u(\Delta t-u)/\Delta t$.
+
+Với log-price GBM, có thể tách drift và áp dụng cầu Brownian cho thành phần Brownian. Cách này giúp ước lượng xác suất chạm barrier giữa hai điểm quan sát.
+
+## Giới hạn
+
+Brownian Bridge không khôi phục một đường đi thật đã không được mô phỏng; nó cung cấp phân phối có điều kiện hoặc ước lượng xác suất cho phần đường đi ẩn. Công thức cụ thể phụ thuộc loại barrier và process.
+
+Ứng dụng gồm barrier, liquidation threshold, range exit trong concentrated liquidity và first-passage probabilities.
