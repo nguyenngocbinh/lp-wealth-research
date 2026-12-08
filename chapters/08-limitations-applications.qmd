@@ -1,0 +1,17 @@
+---
+title: "08 · Giới hạn và ứng dụng"
+---
+
+## Rủi ro mô hình
+
+GBM giả định volatility hằng và không có jumps. Thị trường crypto có thể có volatility clustering, jumps, regime changes và thanh khoản biến động. Kết quả GBM là kết quả trong mô hình chuẩn hóa, không phải dự báo thực tế.
+
+## Rủi ro AMM
+
+Mô hình lý thuyết có thể bỏ qua trading fees, gas, rebalancing cost, MEV, incentive token, smart contract/oracle/bridge risk, concentrated liquidity, depeg và rủi ro đối tác.
+
+## So sánh với buy-and-hold
+
+Cần thống nhất vốn ban đầu, thời điểm đầu tư, numeraire, horizon, cách tái đầu tư phí, exposure, gas và chi phí giao dịch.
+
+Một kết quả có lợi trong mô hình không đồng nghĩa LP sẽ có lợi nhuận dương ngoài thực tế. Cần kiểm định ngoài mẫu, stress scenarios và chi phí thực thi trước khi kết luận ứng dụng.
