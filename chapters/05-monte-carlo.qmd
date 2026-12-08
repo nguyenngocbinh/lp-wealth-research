@@ -1,0 +1,31 @@
+---
+title: "05 · Mô phỏng Monte Carlo"
+---
+
+## Ý tưởng
+
+Monte Carlo tạo nhiều đường đi giá theo mô hình đã chọn, tính wealth trên từng đường đi rồi tổng hợp phân phối kết quả. Phương pháp chỉ mô phỏng đúng mô hình giả định.
+
+## Rời rạc hóa GBM
+
+Với $N$ bước trên khoảng thời gian $T$, $\Delta t=T/N$:
+
+$$
+S_{t+\Delta t}=S_t\exp\left[
+(\mu-\tfrac12\sigma^2)\Delta t
++\sigma\sqrt{\Delta t}Z_t
+\right].
+$$
+
+## Vector hóa
+
+Nên mô phỏng ma trận `n_paths × (n_steps + 1)` thay vì vòng lặp Python trên từng path. Với số lượng path lớn, cần chia batch để kiểm soát RAM.
+
+## Thống kê nên báo cáo
+
+- Mean, median và quantiles của terminal wealth.
+- Mean/median log-growth.
+- Standard error và confidence interval của estimator.
+- Seed, số path, số bước, horizon, drift convention và volatility.
+
+Sai số Monte Carlo thường giảm theo bậc $1/\sqrt{M}$, với $M$ là số path. Tăng số path không sửa được model misspecification hoặc discretization bias.
