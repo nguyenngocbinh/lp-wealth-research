@@ -1,0 +1,26 @@
+.hero-panel {
+  padding: 2.4rem 2.6rem;
+  margin: 0 0 2rem 0;
+  border-radius: 1.1rem;
+  background: linear-gradient(125deg, #26103d 0%, #542477 55%, #7b3fa0 100%);
+  color: #fff;
+  box-shadow: 0 14px 36px rgba(35, 12, 54, .18);
+}
+.hero-panel h1 {
+  color: #fff;
+  font-size: clamp(2.1rem, 5vw, 3.5rem);
+  margin: .2rem 0 .8rem;
+}
+.hero-panel p {
+  max-width: 760px;
+  font-size: 1.12rem;
+  opacity: .92;
+}
+.hero-kicker {
+  letter-spacing: .16em;
+  font-size: .72rem;
+  font-weight: 700;
+  opacity: .75;
+}
+h2 { margin-top: 2.1rem; }
+.callout { border-radius: .65rem; }
