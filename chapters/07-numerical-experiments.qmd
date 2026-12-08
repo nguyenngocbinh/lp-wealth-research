@@ -1,0 +1,27 @@
+---
+title: "07 · Thiết kế thí nghiệm số"
+---
+
+## Ma trận thí nghiệm
+
+Thay đổi độc lập volatility, drift convention, tham số pool, horizon, timestep và số Monte Carlo paths.
+
+## Kiểm tra hội tụ
+
+Tăng số path để đánh giá sai số thống kê. Cố định số path rồi tăng số bước thời gian để quan sát discretization bias. Tách biệt hai nguồn sai số này.
+
+## Benchmark
+
+Nếu có nghiệm giải tích, so sánh bằng sai lệch tuyệt đối/tương đối, Monte Carlo standard error và confidence interval. Nếu không có nghiệm giải tích, mô tả kiểm tra thay thế và không gọi kết quả là đã chứng minh.
+
+## Reproducibility checklist
+
+| Thành phần | Cần ghi nhận |
+|---|---|
+| Mô hình | SDE, pool function, drift convention |
+| Tham số | Giá trị và đơn vị |
+| Thời gian | Horizon, timestep, annualization |
+| Máy tính | CPU/GPU, thư viện, phiên bản |
+| Ngẫu nhiên | Seed, generator |
+| Kết quả | Summary statistics, confidence intervals |
+| Mã | Commit SHA, lệnh chạy |
